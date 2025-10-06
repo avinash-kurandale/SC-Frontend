@@ -6,7 +6,7 @@ function Hero() {
     return (  
         <div className='container p-10'>
             <div className='row text-center'>
-                <img src="/media/images/homeHero.png" alt="Home Hero" style={{height: "100%" , width:"100%" , objectFit: "cover" , borderRadius:"12px"}} className='b-1' />
+                <img src="/media/images/homeHero.png" alt="Home Hero" style={{height: "50%" , width:"100%" , objectFit: "cover" , borderRadius:"12px"}} className='b-1' />
                 <h1 className='mt=5'>StudyCrate</h1>
                 <p>
                    Modern platform for adaptive learning.
